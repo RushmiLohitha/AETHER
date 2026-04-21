@@ -1,0 +1,6 @@
+Subject: URGENT: Your PayPal Account Suspended
+From: security@paypa1-support.com
+To: user@gmail.com
+
+Dear User, 
+We noticed suspicious activity. Click here <a href="http://bad-link.com">Verify Now</a> to unlock your funds.
